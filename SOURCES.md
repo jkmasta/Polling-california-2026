@@ -11,8 +11,8 @@ Every source used in the proposal deck and research plan, with where it is used.
 
 | # | Source | Used for |
 |---|---|---|
-| 1 | Alvarez, R. Michael. *PS 101: The 2026 Midterm Elections — Course Schedule and Outline.* Caltech, Fall 2026. | Deadlines (Timeline slide); project, replication and AI-disclosure requirements |
-| 2 | Alvarez, R. Michael. *PS 101: The 2026 Midterm Elections — Course Introduction.* Lecture slides, Sept. 29, 2026. | Props 39 and 40 highlighted; 14 statewide measures; the professor's project ideas |
+| 1 | Alvarez, R. Michael. *PS 101: The 2026 Midterm Elections - Course Schedule and Outline.* Caltech, Fall 2026. | Deadlines (Timeline slide); project, replication and AI-disclosure requirements |
+| 2 | Alvarez, R. Michael. *PS 101: The 2026 Midterm Elections - Course Introduction.* Lecture slides, Sept. 29, 2026. | Props 39 and 40 highlighted; 14 statewide measures; the professor's project ideas |
 | 3 | Alvarez, R. Michael. *Polling and Election Prediction: Should We Believe the Pundits?* Lecture slides, Oct. 6, 2026. | All 2024 polling-error figures on the "Why This Matters" slide; margin-of-error-on-a-lead rule; total survey error framework |
 
 ## 2. Polling research (cited through the Oct. 6 lecture)
