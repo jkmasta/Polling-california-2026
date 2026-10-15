@@ -72,6 +72,7 @@ Every source used in the proposal deck and research plan, with where it is used.
 | 30 | CalMatters. "Billionaire tax proposition poll" (newsletter). Sept. 16, 2026. | https://calmatters.org/newsletter/billionaire-tax-proposition-poll/ | PPIC September: Prop 41 51% Yes; Prop 42 54% Yes |
 | 32 | PPIC. "PPIC Statewide Survey Data 2026." | https://www.ppic.org/data-set/ppic-statewide-survey-data-2026/ | PPIC's downloadable survey data |
 | 33 | The Hill. "Prop 40 support drops." Sept. 21, 2026. | https://thehill.com/homenews/campaign/6103019-prop-40-support-drops/amp/ | UC Berkeley Citrin Center / POLITICO poll, Sept. 8–14; 2,418 registered voters; ±2.7. Prop 40: 45% support, 43% oppose, 12% undecided. Original Citrin Center or POLITICO release not yet found. |
+| 34 | Edelman, Adam. "California poll: Voters back a billionaire tax, but the proposal falls short of majority support." NBC News, Sept. 30, 2026. | https://www.nbcnews.com/politics/2026-election/california-poll-voters-back-billionaire-tax-proposal-falls-short-major-rcna600354 | NBCUniversal Local / Telemundo Station Group poll, Sept. 21–24; likely voters; ±4. Prop 40: 48% Yes, 38% No, 14% undecided. Prop 39: 49% Yes, 42% No, 9% undecided. Polling firm and sample size not named. Page blocks automated access; text supplied by Jason from a browser, Oct. 14, 2026. |
 
 Sources 22 (Haznos) and 31 (270toWin) were removed: aggregator pages are not used, only polls with a verified result from the pollster or a news report of it.
 
@@ -82,6 +83,7 @@ Sources 22 (Haznos) and 31 (270toWin) were removed: aggregator pages are not use
 | Pollster (sponsor) | Field dates | Sample | Governor (Becerra–Hilton) | Propositions | Status | Source # |
 |---|---|---|---|---|---|---|
 | Manhattan Institute | Sept. 24 – Oct. 1 | 1,000 likely voters (±3.1) | 55–38 | Prop 40: 35 support, 50 oppose | Verified | 24 |
+| NBCUniversal Local / Telemundo | Sept. 21–24 | Likely voters, size not stated (±4) | — | 39: 49–42; 40: 48–38 | Verified (news report) | 34 |
 | Berkeley IGS | Sept. 15–20 | 4,512 likely voters (±2.0) | 58–33 | — | Verified | 23 |
 | Citrin Center / POLITICO | Sept. 8–14 | 2,418 registered voters (±2.7) | — | 40: 45–43 | Verified (news report) | 33 |
 | PPIC | Sept. 4–10 | 1,103 likely voters (±3.8) | 60–38 | 39: 43–55; 40: 52–46; 41: 51 Yes; 42: 54 Yes | Verified | 5–9, 29, 30 |
@@ -98,5 +100,4 @@ Proposition figures are Yes–No among likely voters unless noted. The IGS Props
 - **Primary sources** (the pollsters' own releases, the Secretary of State, the syllabus and lectures) carry every number in the analysis. News articles are used only to cross-check them.
 - **AAPOR figures** come from the Oct. 6 lecture slides. Before the final report, check each figure against the AAPOR report itself and cite the table directly.
 - **Sponsored polls:** the Hilton campaign poll (internal) and the Manhattan Institute poll (conservative think tank) are real data but have a sponsor with a stake in the result. Record the sponsor in `polls.csv` and test whether these polls differ from the nonpartisan ones.
-- **Could not open:** an NBC News article on a billionaire-tax poll (https://www.nbcnews.com/politics/2026-election/california-poll-voters-back-billionaire-tax-proposal-falls-short-major-rcna600354) blocked automated access (tried twice). Its headline, that Prop 40 support falls short of a majority, matches the Citrin Center / POLITICO poll (source 33), but that is not confirmed. Open it in a browser to check which poll it reports.
 - **Unverified dates:** source 11's publication date and sources 12–14's publication dates are not yet confirmed. Check them when saving the PDFs.
