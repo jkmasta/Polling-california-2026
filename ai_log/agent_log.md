@@ -1,0 +1,19 @@
+# AI agent log
+
+Required by the PS 101 syllabus: every use of generative AI is disclosed. One entry per agent run, newest last. Full chat sessions are saved separately in this folder.
+
+## 2026-10-14 — Claude (chat session)
+- **Asked:** choose a research topic, write the proposal and plan, build the proposal deck, compile sources, find polls.
+- **Changed:** created README.md, SOURCES.md, the folder structure and the first poll inventory (7, then 8 polls).
+- **Sources:** listed in SOURCES.md, sources 1–34.
+
+## 2026-10-28 — Claude, three search agents run in parallel
+- **Asked:** find October 2026 governor and proposition polls; fill blank fields in existing rows.
+- **Agents:** governor-poll search, proposition-poll search, gap filler. Claude then re-opened the key pages to confirm the agents' numbers before adding them.
+- **Changed:** added Emerson College (released Oct. 21) and SurveyUSA / ABC 10News (Sept. 15–20); added Berkeley IGS #2026-20 proposition results; filled PPIC September and July fields and NBC/Telemundo method details from the releases.
+- **Not added (could not verify; pages blocked):** SurveyUSA Oct. 19–24; Citrin Center / Verasight Oct. 9–14 and Sept. 11–16. Listed in SOURCES.md.
+- **Sources:** SOURCES.md, sources 35–40.
+
+## 2026-10-28 — Claude
+- **Asked:** set up Claude Code agents for the project.
+- **Changed:** added CLAUDE.md (project rules), `.claude/agents/` (poll-finder, source-checker, results-collector, analysis-builder), `data/clean/polls.csv` (now the source of truth) and `scripts/make_inventory_xlsx.py`.

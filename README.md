@@ -8,10 +8,25 @@ This project measures how close public pre-election polls came to the official r
 
 | Folder | Contents |
 |---|---|
-| `data/raw/` | Saved PDF copies of every poll release and source page |
-| `data/clean/` | `polls.csv`, `pollsters.csv`, `results.csv` |
+| `data/raw/` | Saved copies of poll releases, source pages and results downloads |
+| `data/clean/` | `polls.csv` (source of truth), the generated poll inventory spreadsheet, `results.csv` (after Nov. 3) |
+| `scripts/` | `make_inventory_xlsx.py`: rebuilds the spreadsheet from `polls.csv` |
 | `notebooks/` | `analysis.ipynb`: rebuilds every table and chart from the CSVs |
-| `ai_log/` | Prompts, AI session summaries and AI-generated code, as the syllabus requires |
+| `ai_log/` | AI use log and session records, as the syllabus requires |
+| `.claude/agents/` | Claude Code agents for this project (see below) |
+
+## Claude Code agents
+
+Open this folder in VS Code with the Claude Code extension (or run `claude` here). Project rules are in `CLAUDE.md`; every agent follows them.
+
+| Agent | Use it to | Example request |
+|---|---|---|
+| `poll-finder` | Find and verify new polls, add them to `polls.csv` (until the Nov. 2 freeze) | "Use the poll-finder agent to check for new California polls" |
+| `source-checker` | Re-check every number against its source | "Use the source-checker agent to audit polls.csv" |
+| `results-collector` | Save official results snapshots after Nov. 3 | "Use the results-collector agent to save the latest results" |
+| `analysis-builder` | Build and run the analysis notebook | "Use the analysis-builder agent to build the error analysis" |
+
+You can also type `@` in Claude Code and pick an agent from the list.
 
 ## Sources
 
