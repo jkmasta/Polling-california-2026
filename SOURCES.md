@@ -123,6 +123,7 @@ Open these in a browser; if the numbers check out before the Nov. 2 freeze, add 
 |---|---|---|
 | UC Berkeley Citrin Center / POLITICO, October | Forbes (source 49): released Oct. 19, Prop 40 46–43. Field dates (reportedly Oct. 9–14), sample and governor result not confirmed. | https://www.politico.com/newsletters/california-playbook/2026/10/21/ramans-apology-and-polling-on-newsom-01128744 ; https://live-citrin-center.pantheon.berkeley.edu/the-citrin-center-x-politico-october-2026/ |
 | McLaughlin & Associates for the California Post | Forbes (source 49): Prop 40 35 support, 53 oppose, 12 undecided; release date not given ("Friday"). GOP-aligned pollster. | Search the California Post / New York Post for the original report |
+| UC Berkeley Citrin Center / Verasight, Sept. 11–16 | Seen only on an aggregator: 1,983 likely voters, Becerra 54, Hilton 36. May or may not be the same survey as the Sept. 8–14 Citrin / POLITICO poll already in the inventory. | https://www.politico.com/newsletters/california-playbook/2026/09/25/xavier-becerras-dispassionate-supporters-01092984 |
 | SurveyUSA, Oct. 19–24 (original report) | Already in the inventory from a news report (source 45); the report itself would give MOE, sponsor and Props 41–42. | https://results.surveyusa.com/client/PollReport.aspx?g=b118a915-559d-4669-b870-8a3eae933903 |
 
 ---
