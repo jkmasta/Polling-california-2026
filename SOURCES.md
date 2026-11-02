@@ -79,16 +79,30 @@ Every source used in the proposal deck and research plan, with where it is used.
 | 38 | FOX40. "New poll shows Becerra with wide lead over Hilton in California governor race." Oct. 21, 2026. | https://fox40.com/inside-california-politics/new-poll-shows-becerra-with-wide-lead-over-hilton-in-california-governor-race/amp/ | Emerson College / Inside California Politics poll, released Oct. 21; 1,000 likely voters; ±3.1. Becerra 60%, Hilton 33%, undecided 7%; with leaners 64–36. Field dates not stated. |
 | 39 | NBC Los Angeles. "Poll: How California voters view Trump and Newsom's performance." Sept. 30, 2026. | https://www.nbclosangeles.com/elections/poll-california-voters-trump-newsom-performance/3949090/ | Method for source 34's poll: conducted by Mason-Dixon Polling & Strategy; 625 registered voters who said they are likely to vote; live telephone; ±4 |
 | 40 | PPIC Statewide Survey. *Californians and the Environment*, July 2026. | https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-the-environment-july-2026.pdf | Governor, June 29 – July 6: Becerra 61%, Hilton 36%, don't know 2%; 1,003 likely voters, ±3.8 |
+| 41 | Emerson College Polling. "California 2026 Poll: Xavier Becerra holds 27-point lead over Steve Hilton." Oct. 21, 2026. | https://emersoncollegepolling.com/california-2026-poll-xavier-becerra-holds-27-point-lead-over-steve-hilton/ | Emerson's own release: field Oct. 17–19; 1,000 likely voters; ±3.1; MMS text-to-web plus online panels. Becerra 60, Hilton 33, undecided 7. Confirms source 38. |
+| 42 | PPIC Statewide Survey. *Californians and Their Government*, October 2026. | https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-october-2026.pdf | Field Oct. 16–22; 1,086 likely voters; ±3.8; online. Governor 61–37. Yes–No: Prop 39 41–58; Prop 40 46–52; Prop 41 48–49; Prop 42 51–47. |
+| 43 | Berkeley IGS Poll #2026-22 (propositions). Release, Oct. 29, 2026. | https://escholarship.org/content/qt72722408/qt72722408.pdf | Field Oct. 19–25; 1,477 likely voters; ±3. Yes–No–Undecided: Prop 39 37–57–5; Prop 40 42–50–8; Prop 41 38–47–16; Prop 42 43–45–12. |
+| 44 | Berkeley IGS Poll #2026-23 (governor). Release, Oct. 30, 2026. | https://escholarship.org/content/qt7z31p3cb/qt7z31p3cb.pdf | Same survey as source 43. Becerra 61, Hilton 34, undecided 5. Funded in part by the Los Angeles Times. |
+| 45 | Segura, Daniella. "Poll shows Becerra maintaining wide lead in California governor's race." Desert Sun (USA TODAY Network), via Yahoo News, Oct. 27, 2026. | https://www.yahoo.com/news/politics/articles/poll-shows-becerra-maintaining-wide-172203075.html | SurveyUSA poll, Oct. 19–24, released Oct. 26; 799 likely voters of 1,000 surveyed. Becerra 54, Hilton 32, undecided 14. Prop 39 49–42–10; Prop 40 44–43–13. |
+| 46 | ActiVote. California governor poll, Oct. 31, 2026. | https://www.activote.net/polls/2026/ca-governor/2026-10-31/ | Field Oct. 17–31; 400 likely voters; average expected error 4.9. Becerra 63.2, Hilton 36.8 (two-way). |
+| 47 | ActiVote. California governor poll, Oct. 16, 2026. | https://www.activote.net/polls/2026/ca-governor/2026-10-16/ | Field Sept. 24 – Oct. 16; 400 likely voters; ±4.9. Becerra 62.8, Hilton 37.2 (two-way). |
+| 48 | Lagos, Marisa. "Is California's proposed billionaire tax in trouble? New polls find bad news." KQED, Oct. 29, 2026. | https://www.kqed.org/news/12106950/is-californias-proposed-billionaire-tax-in-trouble-new-polls-find-bad-news | Cross-check of IGS and PPIC October results. Describes Props 41 and 42 as "slightly ahead," which the IGS release contradicts (see quality notes). |
+| 49 | Dorn, Sara. "Latest polls in 2026 midterms." Forbes, Oct. 30, 2026. | https://forbes.com/sites/saradorn/2026/10/30/latest-polls-in-2026-midterms-democrat-adam-hamilton-ahead-in-kansas-senate-race-in-2-polls | Lead only: reports a Citrin Center / POLITICO poll released Oct. 19 (Prop 40 46–43) and a McLaughlin & Associates poll for the California Post (Prop 40 35–53). Neither added; see "not yet verified." |
 
 Sources 22 (Haznos) and 31 (270toWin) were removed: aggregator pages are not used, only polls with a verified result from the pollster or a news report of it.
 
-## Poll inventory (general election, as of Oct. 28, 2026)
+## Poll inventory (general election, as of Nov. 1, 2026)
 
-"Verified" means the numbers were read from the pollster's own release or a news report of it. Polls found only on aggregator websites are not included. The same data, with margins calculated, is in `data/clean/Polling_California_2026_Poll_Inventory.xlsx`.
+"Verified" means the numbers were read from the pollster's own release or a news report of it. Polls found only on aggregator websites are not included. The same data, with margins calculated, is in `data/clean/polls.csv` and the generated spreadsheet.
 
 | Pollster (sponsor) | Field dates | Sample | Governor (Becerra–Hilton) | Propositions (Yes–No) | Status | Source # |
 |---|---|---|---|---|---|---|
-| Emerson College (Inside California Politics) | Not stated; released Oct. 21 | 1,000 likely voters (±3.1) | 60–33 | — | Verified (news report) | 38 |
+| ActiVote | Oct. 17–31 | 400 likely voters (±4.9) | 63.2–36.8 | — | Verified | 46 |
+| Berkeley IGS (LA Times) | Oct. 19–25 | 1,477 likely voters (±3) | 61–34 | 39: 37–57; 40: 42–50; 41: 38–47; 42: 43–45 | Verified | 43, 44 |
+| SurveyUSA | Oct. 19–24 | 799 likely voters | 54–32 | 39: 49–42; 40: 44–43 | Verified (news report) | 45 |
+| PPIC | Oct. 16–22 | 1,086 likely voters (±3.8) | 61–37 | 39: 41–58; 40: 46–52; 41: 48–49; 42: 51–47 | Verified | 42 |
+| Emerson College (Inside California Politics) | Oct. 17–19 | 1,000 likely voters (±3.1) | 60–33 | — | Verified | 41 |
+| ActiVote | Sept. 24 – Oct. 16 | 400 likely voters (±4.9) | 62.8–37.2 | — | Verified | 47 |
 | Manhattan Institute | Sept. 24 – Oct. 1 | 1,000 likely voters (±3.1) | 55–38 | 40: 35–50 | Verified | 24 |
 | Mason-Dixon (NBCUniversal Local / Telemundo) | Sept. 21–24 | 625 registered, likely to vote (±4) | — | 39: 49–42; 40: 48–38 | Verified (news report) | 34, 39 |
 | Berkeley IGS | Sept. 15–20 | 4,512 likely voters (±2.0) | 58–33 | 39: 39–52; 40: 45–42; 41: 37–33; 42: 43–34 | Verified | 23, 35 |
@@ -101,18 +115,15 @@ Sources 22 (Haznos) and 31 (270toWin) were removed: aggregator pages are not use
 
 Proposition figures are among likely voters unless noted.
 
-## Polls known to exist but not yet verified (Oct. 28, 2026)
+## Polls known to exist but not yet verified (Nov. 1, 2026)
 
-These were seen only on an aggregator site, and the original pages block automated access. Open them in a browser; if the numbers check out, add them.
+Open these in a browser; if the numbers check out before the Nov. 2 freeze, add them.
 
-| Poll | Reported field dates | Where to verify |
+| Poll | What is known | Where to verify |
 |---|---|---|
-| SurveyUSA (reported 799 likely voters, Becerra 54, Hilton 32) | Oct. 19–24 | https://results.surveyusa.com/client/PollReport.aspx?g=b118a915-559d-4669-b870-8a3eae933903 |
-| UC Berkeley Citrin Center / Verasight (reported 909 likely voters, Becerra 55, Hilton 35) | Oct. 9–14 | https://www.politico.com/newsletters/california-playbook/2026/10/21/ramans-apology-and-polling-on-newsom-01128744 |
-| UC Berkeley Citrin Center / Verasight (reported 1,983 likely voters, Becerra 54, Hilton 36) | Sept. 11–16 | https://www.politico.com/newsletters/california-playbook/2026/09/25/xavier-becerras-dispassionate-supporters-01092984 |
-| Emerson College original release (field dates, any proposition results) | — | https://emersoncollegepolling.com/california-2026-poll-xavier-becerra-holds-27-point-lead-over-steve-hilton/ |
-
-No October PPIC or Berkeley IGS poll was found as of Oct. 28.
+| UC Berkeley Citrin Center / POLITICO, October | Forbes (source 49): released Oct. 19, Prop 40 46–43. Field dates (reportedly Oct. 9–14), sample and governor result not confirmed. | https://www.politico.com/newsletters/california-playbook/2026/10/21/ramans-apology-and-polling-on-newsom-01128744 ; https://live-citrin-center.pantheon.berkeley.edu/the-citrin-center-x-politico-october-2026/ |
+| McLaughlin & Associates for the California Post | Forbes (source 49): Prop 40 35 support, 53 oppose, 12 undecided; release date not given ("Friday"). GOP-aligned pollster. | Search the California Post / New York Post for the original report |
+| SurveyUSA, Oct. 19–24 (original report) | Already in the inventory from a news report (source 45); the report itself would give MOE, sponsor and Props 41–42. | https://results.surveyusa.com/client/PollReport.aspx?g=b118a915-559d-4669-b870-8a3eae933903 |
 
 ---
 
@@ -122,4 +133,6 @@ No October PPIC or Berkeley IGS poll was found as of Oct. 28.
 - **AAPOR figures** come from the Oct. 6 lecture slides. Before the final report, check each figure against the AAPOR report itself and cite the table directly.
 - **Sponsored polls:** the Hilton campaign poll (internal) and the Manhattan Institute poll (conservative think tank) are real data but have a sponsor with a stake in the result. Record the sponsor in `polls.csv` and test whether these polls differ from the nonpartisan ones.
 - **News reports that misstate a poll:** a Mercury News report (reprinted by CPA Practice Advisor) gives PPIC's Prop 40 result as 52–42; PPIC's own release says 52–46. Always use the pollster's release when the two disagree.
+- **KQED vs. Berkeley IGS (October):** KQED described Props 41 and 42 as "slightly ahead"; the IGS release tables and text show both behind (41: 38–47; 42: 43–45). The release is used.
+- **ActiVote:** its release pages do not describe how respondents are recruited, and its field periods are long (2–3 weeks). Treat its results with care until its methodology page is checked.
 - **Unverified dates:** source 11's publication date and sources 12–14's publication dates are not yet confirmed. Check them when saving the PDFs.

@@ -17,3 +17,9 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 ## 2026-10-28 — Claude
 - **Asked:** set up Claude Code agents for the project.
 - **Changed:** added CLAUDE.md (project rules), `.claude/agents/` (poll-finder, source-checker, results-collector, analysis-builder), `data/clean/polls.csv` (now the source of truth) and `scripts/make_inventory_xlsx.py`.
+
+## 2026-11-01 — Claude, two poll-finder agents run in parallel (final pre-freeze check)
+- **Asked:** find polls released since Oct. 28; retry three polls that were blocked earlier. Agents reported only; Claude re-opened every source page before changing data.
+- **Changed:** added PPIC October (Oct. 16–22), Berkeley IGS #2026-22/#2026-23 (Oct. 19–25), SurveyUSA (Oct. 19–24, via Desert Sun), ActiVote (two releases); filled Emerson field dates and mode from Emerson's own release.
+- **Not added:** Citrin Center / POLITICO October and McLaughlin / California Post (only partial details in a Forbes roundup); a NY Post/AOL lead turned out to be a December 2025 poll. Listed in SOURCES.md.
+- **Sources:** SOURCES.md, sources 41–49.
