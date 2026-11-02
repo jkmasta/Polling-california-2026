@@ -88,6 +88,7 @@ Every source used in the proposal deck and research plan, with where it is used.
 | 47 | ActiVote. California governor poll, Oct. 16, 2026. | https://www.activote.net/polls/2026/ca-governor/2026-10-16/ | Field Sept. 24 – Oct. 16; 400 likely voters; ±4.9. Becerra 62.8, Hilton 37.2 (two-way). |
 | 48 | Lagos, Marisa. "Is California's proposed billionaire tax in trouble? New polls find bad news." KQED, Oct. 29, 2026. | https://www.kqed.org/news/12106950/is-californias-proposed-billionaire-tax-in-trouble-new-polls-find-bad-news | Cross-check of IGS and PPIC October results. Describes Props 41 and 42 as "slightly ahead," which the IGS release contradicts (see quality notes). |
 | 49 | Dorn, Sara. "Latest polls in 2026 midterms." Forbes, Oct. 30, 2026. | https://forbes.com/sites/saradorn/2026/10/30/latest-polls-in-2026-midterms-democrat-adam-hamilton-ahead-in-kansas-senate-race-in-2-polls | Lead only: reports a Citrin Center / POLITICO poll released Oct. 19 (Prop 40 46–43) and a McLaughlin & Associates poll for the California Post (Prop 40 35–53). Neither added; see "not yet verified." |
+| 50 | Jones, Blake and Melanie Mason. "Raman's apology and polling on Newsom." POLITICO California Playbook, Oct. 21, 2026. | https://www.politico.com/newsletters/california-playbook/2026/10/21/ramans-apology-and-polling-on-newsom-01128744 | Citrin Center / POLITICO poll fielded by TrueDot, Oct. 9–14; 1,149 registered voters (±3.2) including 909 likely voters (±3.6); online, English and Spanish, Verasight sample. Becerra "on track to beat" Hilton "by a 20-point margin" (no shares given). Page blocks automated access; text supplied by Jason, Nov. 1, 2026. |
 
 Sources 22 (Haznos) and 31 (270toWin) were removed: aggregator pages are not used, only polls with a verified result from the pollster or a news report of it.
 
@@ -103,6 +104,7 @@ Sources 22 (Haznos) and 31 (270toWin) were removed: aggregator pages are not use
 | PPIC | Oct. 16–22 | 1,086 likely voters (±3.8) | 61–37 | 39: 41–58; 40: 46–52; 41: 48–49; 42: 51–47 | Verified | 42 |
 | Emerson College (Inside California Politics) | Oct. 17–19 | 1,000 likely voters (±3.1) | 60–33 | — | Verified | 41 |
 | ActiVote | Sept. 24 – Oct. 16 | 400 likely voters (±4.9) | 62.8–37.2 | — | Verified | 47 |
+| Citrin Center / POLITICO (TrueDot) | Oct. 9–14 | 909 likely voters (±3.6) | 20-point Becerra lead; shares not reported | — | Verified (news report) | 50 |
 | Manhattan Institute | Sept. 24 – Oct. 1 | 1,000 likely voters (±3.1) | 55–38 | 40: 35–50 | Verified | 24 |
 | Mason-Dixon (NBCUniversal Local / Telemundo) | Sept. 21–24 | 625 registered, likely to vote (±4) | — | 39: 49–42; 40: 48–38 | Verified (news report) | 34, 39 |
 | Berkeley IGS | Sept. 15–20 | 4,512 likely voters (±2.0) | 58–33 | 39: 39–52; 40: 45–42; 41: 37–33; 42: 43–34 | Verified | 23, 35 |
@@ -121,7 +123,7 @@ Open these in a browser; if the numbers check out before the Nov. 2 freeze, add 
 
 | Poll | What is known | Where to verify |
 |---|---|---|
-| UC Berkeley Citrin Center / POLITICO, October | Forbes (source 49): released Oct. 19, Prop 40 46–43. Field dates (reportedly Oct. 9–14), sample and governor result not confirmed. | https://www.politico.com/newsletters/california-playbook/2026/10/21/ramans-apology-and-polling-on-newsom-01128744 ; https://live-citrin-center.pantheon.berkeley.edu/the-citrin-center-x-politico-october-2026/ |
+| Citrin Center / POLITICO Prop 40 result | Forbes (source 49): a Citrin Center / POLITICO release dated Oct. 19 with Prop 40 46–43. The Oct. 9–14 poll (source 50) reports no proposition results, so it is unclear which survey this is. | Search POLITICO for its Prop 40 poll story around Oct. 19 |
 | McLaughlin & Associates for the California Post | Forbes (source 49): Prop 40 35 support, 53 oppose, 12 undecided; release date not given ("Friday"). GOP-aligned pollster. | Search the California Post / New York Post for the original report |
 | UC Berkeley Citrin Center / Verasight, Sept. 11–16 | Seen only on an aggregator: 1,983 likely voters, Becerra 54, Hilton 36. May or may not be the same survey as the Sept. 8–14 Citrin / POLITICO poll already in the inventory. | https://www.politico.com/newsletters/california-playbook/2026/09/25/xavier-becerras-dispassionate-supporters-01092984 |
 | SurveyUSA, Oct. 19–24 (original report) | Already in the inventory from a news report (source 45); the report itself would give MOE, sponsor and Props 41–42. | https://results.surveyusa.com/client/PollReport.aspx?g=b118a915-559d-4669-b870-8a3eae933903 |
