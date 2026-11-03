@@ -37,7 +37,7 @@ All sources are listed in [SOURCES.md](SOURCES.md).
 | Date | Deliverable |
 |---|---|
 | Oct. 15, 2026 | Proposal deck |
-| Nov. 2, 2026 | Poll file frozen |
+| Nov. 2, 2026 | Poll file frozen (done: commit `e28817e`, 16 polls) |
 | Nov. 12, 2026 | Progress report deck |
 | Dec. 1, 2026 | Lightning presentation |
 | Dec. 6, 2026 | Final report deck and this repository |

@@ -27,3 +27,6 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 ## 2026-11-01 — Claude
 - **Asked:** add the Citrin Center / POLITICO October poll from page text Jason pasted (POLITICO blocks automated access).
 - **Changed:** added the Oct. 9–14 poll to polls.csv with method details; vote-share cells left blank because the report gives only a 20-point margin. Source 50.
+
+## 2026-11-02 — Claude
+- **Poll freeze recorded.** `data/clean/polls.csv` is frozen as of commit `e28817e` (16 polls). No polls may be added after Nov. 2, 2026 (CLAUDE.md analysis rules). A `polls-final` git tag could not be pushed from this session; Jason can add it from his computer with `git tag polls-final e28817e && git push origin polls-final`.
