@@ -1,0 +1,6 @@
+pollster,field_end,Prop 40,Prop 41,Prop 42,poll_order,matches_actual
+Berkeley IGS (Polls #2026-22 and #2026-23),2026-10-25,42.0,38.0,43.0,Prop 42 > Prop 40 > Prop 41,True
+PPIC Statewide Survey,2026-10-22,46.0,48.0,51.0,Prop 42 > Prop 41 > Prop 40,False
+Berkeley IGS (Polls #2026-19 and #2026-20),2026-09-20,45.0,37.0,43.0,Prop 40 > Prop 42 > Prop 41,False
+PPIC Statewide Survey,2026-09-10,52.0,51.0,54.0,Prop 42 > Prop 40 > Prop 41,True
+Berkeley IGS / LA Times (Poll #2026-16),2026-08-09,48.0,35.0,40.0,Prop 40 > Prop 42 > Prop 41,False

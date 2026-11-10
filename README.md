@@ -10,8 +10,9 @@ This project measures how close public pre-election polls came to the official r
 |---|---|
 | `data/raw/` | Saved copies of poll releases, source pages and results downloads |
 | `data/clean/` | `polls.csv` (source of truth), the generated poll inventory spreadsheet, `results.csv` (after Nov. 3) |
-| `scripts/` | `make_inventory_xlsx.py`: rebuilds the spreadsheet from `polls.csv` |
+| `scripts/` | `make_inventory_xlsx.py` rebuilds the spreadsheet from `polls.csv`; `make_notebook.py` writes the analysis notebook |
 | `notebooks/` | `analysis.ipynb`: rebuilds every table and chart from the CSVs |
+| `outputs/` | Tables and charts written by the notebook (regenerated on every run) |
 | `ai_log/` | AI use log and session records, as the syllabus requires |
 | `.claude/agents/` | Claude Code agents for this project (see below) |
 
@@ -42,3 +43,10 @@ All sources are listed in [SOURCES.md](SOURCES.md).
 | Dec. 1, 2026 | Lightning presentation |
 | Dec. 6, 2026 | Final report deck and this repository |
 | Dec. 10, 2026 | Final briefing |
+
+## Reproduce
+
+```
+pip install -r requirements.txt
+cd notebooks && jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
+```

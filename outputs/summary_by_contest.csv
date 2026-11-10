@@ -1,0 +1,6 @@
+contest,n,mean_signed_error,mean_abs_error,share_outside_moe_pct
+Governor,12,-8.1,8.1,45.0
+Prop 39,8,15.2,15.3,71.0
+Prop 40,10,6.7,9.7,78.0
+Prop 41,5,9.4,9.8,80.0
+Prop 42,5,2.4,4.6,40.0
