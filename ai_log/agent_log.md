@@ -35,3 +35,6 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 - **Found:** no results had been collected since the poll freeze; the election-night snapshot (Nov. 3) was never taken.
 - **Changed:** created `data/clean/results.csv` with an interim snapshot of the AP count as shown on KQED's results pages (Nov. 8–9, about 77% of expected vote counted), and a raw record in `data/raw/results/`. The Secretary of State site and the Wayback Machine could not be opened from this session.
 - **Still needed:** an official SoS snapshot, and election-night numbers (to be recovered from an archived copy of the SoS page or timestamped election-night reports).
+
+## 2026-11-09 — Claude
+- **Changed:** appended the official Secretary of State snapshot (as of Nov. 9, 2026, 5:14 p.m.; governor and all 14 propositions) to `data/clean/results.csv`, from screenshots Jason took of electionresults.sos.ca.gov. Screenshots saved in `data/raw/results/`. Percentages re-computed from the vote counts and match the site. The earlier AP/KQED rows stay in the file as an interim snapshot.
