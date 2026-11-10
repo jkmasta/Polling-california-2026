@@ -38,3 +38,6 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 
 ## 2026-11-09 — Claude
 - **Changed:** appended the official Secretary of State snapshot (as of Nov. 9, 2026, 5:14 p.m.; governor and all 14 propositions) to `data/clean/results.csv`, from screenshots Jason took of electionresults.sos.ca.gov. Screenshots saved in `data/raw/results/`. Percentages re-computed from the vote counts and match the site. The earlier AP/KQED rows stay in the file as an interim snapshot.
+
+## 2026-11-09 — Claude
+- **Election-night snapshot not recoverable.** Jason checked Internet Archive copies of electionresults.sos.ca.gov/returns/ballot-measures and the governor page from Nov. 4, 2026; both were blank (the site's bot protection, Incapsula, appears in the capture). The optional election-night vs. final-count comparison is dropped; instead, the count shift will be tracked from the Nov. 9 SoS snapshot forward.
