@@ -51,3 +51,9 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 
 ## 2026-11-10 — Claude
 - **Changed:** added the Secretary of State ballot-measures table from a screenshot Jason took on Nov. 10, 2026 (all 14 propositions) to `results.csv` and `data/raw/results/`. The screenshot has no "as of" header; the time is recorded as assumed (Nov. 10, 5:31 p.m., matching the governor CSV; vote totals consistent) pending confirmation. Every percentage re-computed from the vote counts matches. Reran the notebook.
+
+## 2026-11-11 — Claude (main session): progress report deck
+- Asked: build the Nov. 12 progress report deck (8–12 slides, lecture style).
+- Changed: no data files. Built an 11-slide deck (Slides artifact) from outputs/*.csv and figures/ produced by notebooks/analysis.ipynb (results as of Nov. 10, 2026, 5:31 pm).
+- Checked: every number on the slides re-read from outputs/summary_*.csv, props_40_42_ranking.csv and data/clean/results.csv. Fixed one wording claim ("most frequent pollsters were most accurate" → "among pollsters with several polls") because Emerson and ActiVote, with 1–2 polls, had smaller errors.
+- Sources opened: none new.
