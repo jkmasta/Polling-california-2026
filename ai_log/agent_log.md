@@ -48,3 +48,6 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 
 ## 2026-11-10 — Claude
 - **Changed:** added the Secretary of State governor snapshot as of Nov. 10, 2026, 5:31 p.m. (CSV supplied by Jason) to `results.csv` and `data/raw/results/`. Updated the notebook to use the latest official snapshot for each contest, since this snapshot covers only the governor race; propositions still use Nov. 9, 5:14 p.m. Reran the notebook.
+
+## 2026-11-10 — Claude
+- **Changed:** added the Secretary of State ballot-measures table from a screenshot Jason took on Nov. 10, 2026 (all 14 propositions) to `results.csv` and `data/raw/results/`. The screenshot has no "as of" header; the time is recorded as assumed (Nov. 10, 5:31 p.m., matching the governor CSV; vote totals consistent) pending confirmation. Every percentage re-computed from the vote counts matches. Reran the notebook.
