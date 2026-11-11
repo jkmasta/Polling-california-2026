@@ -56,14 +56,15 @@ results = pd.read_csv(DATA / "results.csv")
 results["is_sos"] = results["source_url"].str.startswith("https://electionresults.sos.ca.gov")
 results["snapshot_ts"] = pd.to_datetime(results["snapshot_time"].str.slice(0, 22), errors="coerce", utc=True)
 sos = results[results["is_sos"]]
-latest = sos["snapshot_ts"].max()
-snap = sos[sos["snapshot_ts"] == latest]
-SNAPSHOT_LABEL = snap["snapshot_time"].iloc[0]
+# Latest official snapshot for EACH contest (some snapshots cover only the governor race).
+latest_ts = sos.groupby("contest")["snapshot_ts"].transform("max")
+snap = sos[sos["snapshot_ts"] == latest_ts]
+SNAPSHOT_LABEL = snap["snapshot_time"].min()   # oldest snapshot in use, for labels
 _t = pd.Timestamp(SNAPSHOT_LABEL[:16])
 SNAPSHOT_PRETTY = f"{_t:%b.} {_t.day}, {_t.year}, {_t.hour % 12 or 12}:{_t:%M} {'p.m.' if _t.hour >= 12 else 'a.m.'} PT"
 print(f"{len(polls)} polls loaded")
-print(f"Results: official Secretary of State snapshot as of {SNAPSHOT_LABEL}")
-print(snap["precincts_or_ballots_reported"].iloc[0])""")
+print("Results: latest official Secretary of State snapshot for each contest")
+display(snap[snap["contest"].isin(list(CONTESTS))].drop_duplicates("contest")[["contest", "snapshot_time", "precincts_or_ballots_reported"]])""")
 
 md("## 2. Actual two-party margins (as of the snapshot)")
 code("""actual = {}
@@ -182,7 +183,7 @@ ax.axvline(0, color=GRID, lw=1, zorder=1)
 ax.set_yticks(range(len(order)), order)
 ax.invert_yaxis()
 ax.set_xlabel("Signed error, points (poll margin − actual margin)\\n← understated Yes / Becerra     overstated Yes / Becerra →")
-ax.set_title(f"Poll errors by contest (dots = polls, red = mean)\\nOfficial results as of {SNAPSHOT_PRETTY} (not yet certified)", loc="left", fontsize=12)
+ax.set_title(f"Poll errors by contest (dots = polls, red = mean)\\nOfficial results, latest count per contest (oldest used: {SNAPSHOT_PRETTY}); not yet certified", loc="left", fontsize=12)
 fig.tight_layout(); fig.savefig(OUT / "figures" / "signed_error_by_contest.png", dpi=200); plt.close(fig)
 
 # Figure 2: absolute error vs days before election

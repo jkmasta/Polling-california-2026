@@ -1,5 +1,5 @@
 contest,n,mean_signed_error,mean_abs_error,share_outside_moe_pct
-Governor,6,-5.0,5.0,0.0
+Governor,6,-4.8,4.8,0.0
 Prop 39,3,10.9,11.0,0.0
 Prop 40,3,1.2,3.4,0.0
 Prop 41,2,3.9,4.8,50.0
