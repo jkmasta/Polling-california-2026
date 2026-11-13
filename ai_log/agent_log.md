@@ -57,3 +57,9 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 - Changed: no data files. Built an 11-slide deck (Slides artifact) from outputs/*.csv and figures/ produced by notebooks/analysis.ipynb (results as of Nov. 10, 2026, 5:31 pm).
 - Checked: every number on the slides re-read from outputs/summary_*.csv, props_40_42_ranking.csv and data/clean/results.csv. Fixed one wording claim ("most frequent pollsters were most accurate" → "among pollsters with several polls") because Emerson and ActiVote, with 1–2 polls, had smaller errors.
 - Sources opened: none new.
+
+## 2026-11-12 — Claude (main session): Nov. 12 results snapshot
+- Asked: add the Nov. 12 Secretary of State results Jason supplied; record the capture time (8:43 p.m.) of the Nov. 10 ballot-measure screenshot.
+- Changed: data/clean/results.csv (+30 rows: governor from SoS CSV "November 12, 2026, 5:26 p.m."; 14 propositions transcribed from Jason's screenshot, header not captured, page time assumed 5:26 p.m.; each Yes % re-computed from vote counts to catch transcription errors). Updated notes on the Nov. 10 proposition rows. Saved raw files in data/raw/results/ (Nov. 10 screenshot renamed with its capture time). Reran notebooks/analysis.ipynb.
+- Effect: main-window findings unchanged in direction; small shifts (governor mean abs 7.9 → 7.8; Prop 40 9.5 → 9.3; Prop 41 9.9 → 10.1; Prop 42 4.9 → 5.0). Props 40–42 order unchanged (42 > 40 > 41).
+- Sources opened: Jason's SoS CSV and screenshot (no web pages).
