@@ -92,6 +92,12 @@ Every source used in the proposal deck and research plan, with where it is used.
 
 Sources 22 (Haznos) and 31 (270toWin) were removed: aggregator pages are not used, only polls with a verified result from the pollster or a news report of it.
 
+## 8. National comparison (added Nov. 13, 2026)
+
+| # | Source | URL | What it supports |
+|---|---|---|---|
+| 51 | Keeter, Scott. "A First Look at Polling Performance in 2026." Pew Research Center, Nov. 6, 2026 (updated Nov. 12, 2026). | https://www.pewresearch.org/short-reads/2026/11/06/a-first-look-at-polling-performance-in-2026/ | National benchmark in `data/clean/national_benchmarks.csv`: signed error (Dem margin in count minus Dem margin in final polling average) for 12 Senate races, 15 governor races and the national House vote; results as of Nov. 11. Polls understated the Democratic margin by at least 2 points in 21 of 27 races; mean understatement about 4 points; Pennsylvania governor (−2.2) the only race overstating Democrats; Alaska Senate excluded. California is not among Pew's races, and the piece does not cover ballot measures. Page read Nov. 13, 2026; the shell cannot download it, so save a PDF copy to `data/raw/national/`. |
+
 ## Poll inventory (general election, as of Nov. 1, 2026)
 
 "Verified" means the numbers were read from the pollster's own release or a news report of it. Polls found only on aggregator websites are not included. The same data, with margins calculated, is in `data/clean/polls.csv` and the generated spreadsheet.
@@ -138,4 +144,5 @@ Open these in a browser; if the numbers check out before the Nov. 2 freeze, add 
 - **News reports that misstate a poll:** a Mercury News report (reprinted by CPA Practice Advisor) gives PPIC's Prop 40 result as 52–42; PPIC's own release says 52–46. Always use the pollster's release when the two disagree.
 - **KQED vs. Berkeley IGS (October):** KQED described Props 41 and 42 as "slightly ahead"; the IGS release tables and text show both behind (41: 38–47; 42: 43–45). The release is used.
 - **ActiVote:** its release pages do not describe how respondents are recruited, and its field periods are long (2–3 weeks). Treat its results with care until its methodology page is checked.
+- **Pew's polling averages (source 51)** are built from aggregator averages (RealClearPolitics, Silver Bulletin, FiftyPlusOne). That is Pew's published method, cited as Pew's finding. The no-aggregator rule covers this project's own poll data, which still comes only from verified releases. Pew's numbers may change as counts finish; recheck before the final report.
 - **Unverified dates:** source 11's publication date and sources 12–14's publication dates are not yet confirmed. Check them when saving the PDFs.

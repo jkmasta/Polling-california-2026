@@ -199,7 +199,45 @@ ax.legend(frameon=False)
 fig.tight_layout(); fig.savefig(OUT / "figures" / "abs_error_vs_days.png", dpi=200); plt.close(fig)
 print(sorted(p.name for p in (OUT / "figures").glob("*.png")))""")
 
-md("""## 9. Notes and limitations
+md("""## 9. California vs. national 2026 polling accuracy (Pew)
+
+*Added Nov. 13, 2026 at Prof. Alvarez's request. This is a descriptive comparison, not one of the tests fixed in advance.*
+
+Benchmark: Scott Keeter, "A First Look at Polling Performance in 2026," Pew Research Center, Nov. 6, 2026 (updated Nov. 12), results as of Nov. 11. Pew compares the **final polling average** (mean of RealClearPolitics, Silver Bulletin and FiftyPlusOne) with the count in 27 Senate and governor races, plus the national House vote. California is not one of Pew's races.
+
+Pew's sign is the opposite of ours (Pew: vote − poll), so Pew's numbers are flipped here: negative = polls understated Democrats / Becerra.
+
+**California analog (our construction):** Pew scores an average of the final polls, not each poll. The closest match in our data is the mean margin of the governor polls fielded in the final month (Oct. 3 – Nov. 2). Its signed error equals the mean signed error of those polls. We built our own average from verified polls instead of using an aggregator's.""")
+code("""nat = pd.read_csv(DATA / "national_benchmarks.csv")
+nat["signed_error"] = -nat["pew_error"]          # convert to this project's sign (poll - actual)
+nat["abs_error"] = nat["signed_error"].abs()
+races = nat[nat["office"].isin(["Senate", "Governor"])]
+nat_summary = races.groupby("office").agg(n=("state", "size"), mean_signed_error=("signed_error", "mean"),
+                                          mean_abs_error=("abs_error", "mean"),
+                                          understated_dem=("signed_error", lambda s: int((s < 0).sum())))
+nat_summary.loc["All 27 races"] = [len(races), races["signed_error"].mean(), races["abs_error"].mean(), int((races["signed_error"] < 0).sum())]
+nat_summary.loc["House (national vote)"] = [1, nat.loc[nat["office"].str.startswith("House"), "signed_error"].iloc[0],
+                                           nat.loc[nat["office"].str.startswith("House"), "abs_error"].iloc[0], 1]
+
+gov_late = late[late["contest"] == "Governor"]
+gov_all = main[main["contest"] == "Governor"]
+ca = pd.DataFrame({
+    "n": [len(gov_late), len(gov_all)],
+    "mean_signed_error": [gov_late["signed_error"].mean(), gov_all["signed_error"].mean()],
+    "mean_abs_error": [abs(gov_late["signed_error"].mean()), gov_all["abs_error"].mean()],
+    "understated_dem": [int((gov_late["signed_error"] < 0).sum()), int((gov_all["signed_error"] < 0).sum())],
+}, index=["CA governor: average of final-month polls", "CA governor: individual polls, Aug. 1 - Nov. 2"])
+comparison = pd.concat([nat_summary, ca]).round(1)
+comparison.index.name = "benchmark"
+comparison.to_csv(OUT / "national_comparison.csv")
+
+gov_nat = races[races["office"] == "Governor"]["abs_error"]
+ca_late_abs = abs(gov_late["signed_error"].mean())
+rank = int((gov_nat > ca_late_abs).sum()) + 1
+print(f"CA final-month governor miss ({ca_late_abs:.1f}) would rank #{rank} largest of {len(gov_nat) + 1} governor races")
+comparison""")
+
+md("""## 10. Notes and limitations
 - **Results are not final.** The snapshot above is the Secretary of State's unofficial count; mail and provisional ballots are still being counted, and margins can move. Rerun this notebook after each new snapshot.
 - **Small numbers.** Each contest has only a handful of polls, so averages describe these polls, not polling in general.
 - **Sponsored polls** (Hilton campaign, Manhattan Institute) and **registered-voter polls** are kept but summarized separately.
