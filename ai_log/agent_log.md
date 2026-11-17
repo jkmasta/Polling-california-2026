@@ -76,3 +76,8 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 - Changed: data/clean/results.csv (+30 rows). Governor rows come from the SoS CSV ("November 16, 2026, 5:41 p.m."). The 14 proposition rows were transcribed from Jason's screenshot (captured 6:31 p.m.); its header was not captured, so the page time is assumed to be 5:41 p.m. Each Yes % was re-computed from the vote counts. Raw files saved in data/raw/results/. Reran notebooks/analysis.ipynb.
 - Effect: same direction on every finding. Mean abs error: governor 7.7, Prop 39 15.1, Prop 40 9.2, Prop 41 10.2, Prop 42 5.2. The late count keeps moving Prop 40 toward Yes: margin −5.8 (Nov. 9) → −4.3 (Nov. 16). CA final-month governor miss 4.6 vs. Pew national governor mean 3.9.
 - Sources opened: Jason's SoS CSV and screenshot only.
+
+## 2026-11-16 — Claude (main session): saved Pew source copy
+- Asked: Jason supplied a PDF of the Pew page (source 51).
+- Changed: added data/raw/national/2026-11-16_pew_keeter_first_look_polling_2026.pdf; updated source 51 in SOURCES.md.
+- Check: compared all 28 race-level values in data/clean/national_benchmarks.csv with the PDF's chart. All match, including Pennsylvania on the "overstated Democratic" side (−2.2). The page shows a Nov. 12, 2026 date, results as of Nov. 11. No data changed.
