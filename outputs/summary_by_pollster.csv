@@ -1,10 +1,10 @@
 organization,n,mean_signed_error,mean_abs_error,share_outside_moe_pct
-Emerson College Polling,1,-2.3,2.3,0.0
-ActiVote,2,-5.3,5.3,0.0
+Emerson College Polling,1,-2.1,2.1,0.0
+ActiVote,2,-5.2,5.2,0.0
+UC Berkeley Citrin Center / POLITICO,1,6.6,6.6,100.0
 Berkeley IGS,15,3.0,6.7,53.0
-UC Berkeley Citrin Center / POLITICO,1,7.1,7.1,100.0
-PPIC,10,4.4,7.7,60.0
-Manhattan Institute,2,-12.9,12.9,100.0
-SurveyUSA,6,11.6,15.6,67.0
-Hilton campaign (David Wolfson),1,-22.2,22.2,100.0
-Mason-Dixon Polling & Strategy,2,22.6,22.6,100.0
+PPIC,10,4.4,7.8,60.0
+Manhattan Institute,2,-13.1,13.1,100.0
+SurveyUSA,6,11.4,15.3,67.0
+Hilton campaign (David Wolfson),1,-22.1,22.1,100.0
+Mason-Dixon Polling & Strategy,2,22.4,22.4,100.0

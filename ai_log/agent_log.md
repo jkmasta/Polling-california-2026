@@ -70,3 +70,9 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 - Result: Pew mean signed error, governor −3.9 (15 races), Senate −4.6 (12), House −4.7 (our sign; negative = understated Democrats). CA governor, average of final-month polls −4.7 (6 polls; −4.5 using one latest poll per pollster); all 12 CA governor polls −7.8. The CA final-month miss would rank 6th largest of 16 governor races.
 - Checks: the Pew table and text were read on pewresearch.org via WebFetch, and the 21-of-27 and about-4-point statements match the table. Means were computed in the notebook, not by hand. Pew does not cover ballot measures, and searches found no national ballot-measure accuracy study. Washington Post, Axios and The Hill pieces could not be opened (blocked), so none of their numbers were used. The TNND/KBAK article (Nov. 10) was read for context only.
 - Sources opened: pewresearch.org (source 51); bakersfieldnow.com TNND article (context, not cited for data).
+
+## 2026-11-16 — Claude (main session): Nov. 16 results snapshot
+- Asked: add the Nov. 16 Secretary of State results Jason supplied.
+- Changed: data/clean/results.csv (+30 rows). Governor rows come from the SoS CSV ("November 16, 2026, 5:41 p.m."). The 14 proposition rows were transcribed from Jason's screenshot (captured 6:31 p.m.); its header was not captured, so the page time is assumed to be 5:41 p.m. Each Yes % was re-computed from the vote counts. Raw files saved in data/raw/results/. Reran notebooks/analysis.ipynb.
+- Effect: same direction on every finding. Mean abs error: governor 7.7, Prop 39 15.1, Prop 40 9.2, Prop 41 10.2, Prop 42 5.2. The late count keeps moving Prop 40 toward Yes: margin −5.8 (Nov. 9) → −4.3 (Nov. 16). CA final-month governor miss 4.6 vs. Pew national governor mean 3.9.
+- Sources opened: Jason's SoS CSV and screenshot only.
