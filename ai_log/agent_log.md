@@ -81,3 +81,9 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 - Asked: Jason supplied a PDF of the Pew page (source 51).
 - Changed: added data/raw/national/2026-11-16_pew_keeter_first_look_polling_2026.pdf; updated source 51 in SOURCES.md.
 - Check: compared all 28 race-level values in data/clean/national_benchmarks.csv with the PDF's chart. All match, including Pennsylvania on the "overstated Democratic" side (−2.2). The page shows a Nov. 12, 2026 date, results as of Nov. 11. No data changed.
+
+## 2026-11-23 — Claude (main session): Nov. 21 results snapshot
+- Asked: add the latest Secretary of State results Jason supplied.
+- Changed: data/clean/results.csv (+30 rows). Governor rows come from the SoS CSV ("November 21, 2026, 4:37 p.m."). The 14 proposition rows were transcribed from Jason's screenshot (captured Nov. 23, 1:02 a.m.). Its header was not captured, so the page time is assumed to be Nov. 21, 4:37 p.m., the update in the governor CSV downloaded at the same time. Each Yes % was re-computed from the vote counts. Raw files saved in data/raw/results/. Reran notebooks/analysis.ipynb.
+- Effect: same direction on every finding. Actual margins: governor +31.3, Prop 39 −21.1, Prop 40 −4.1, Prop 41 −10.5, Prop 42 +2.3. Mean abs error: governor 7.8, Prop 39 15.2, Prop 40 9.1, Prop 41 10.3, Prop 42 5.2. The Prop 40 margin keeps narrowing (−5.8 on Nov. 9 → −4.1). Props 40–42 order unchanged; 2 of 5 polls still match.
+- Sources opened: Jason's SoS CSV and screenshot only.
