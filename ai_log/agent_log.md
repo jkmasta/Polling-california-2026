@@ -87,3 +87,14 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 - Changed: data/clean/results.csv (+30 rows). Governor rows come from the SoS CSV ("November 21, 2026, 4:37 p.m."). The 14 proposition rows were transcribed from Jason's screenshot (captured Nov. 23, 1:02 a.m.). Its header was not captured, so the page time is assumed to be Nov. 21, 4:37 p.m., the update in the governor CSV downloaded at the same time. Each Yes % was re-computed from the vote counts. Raw files saved in data/raw/results/. Reran notebooks/analysis.ipynb.
 - Effect: same direction on every finding. Actual margins: governor +31.3, Prop 39 −21.1, Prop 40 −4.1, Prop 41 −10.5, Prop 42 +2.3. Mean abs error: governor 7.8, Prop 39 15.2, Prop 40 9.1, Prop 41 10.3, Prop 42 5.2. The Prop 40 margin keeps narrowing (−5.8 on Nov. 9 → −4.1). Props 40–42 order unchanged; 2 of 5 polls still match.
 - Sources opened: Jason's SoS CSV and screenshot only.
+
+## 2026-12-02 — Claude (main session): robustness checks, exploratory undecided check, class feedback
+- Asked: Jason approved adding an undecided-voter check after the Dec. 1 lightning-talk feedback, and asked what remains.
+- Changed:
+  - scripts/make_notebook.py gains section 8a (planned robustness checks: likely-voter polls only; without the two sponsored polls) and section 8b (exploratory, labeled as added after results: rescore proposition polls assuming every undecided voted No).
+  - Reran notebooks/analysis.ipynb; new outputs/robustness_checks.csv and outputs/exploratory_undecided.csv.
+  - Added docs/feedback_2026-12-01.md.
+- Results:
+  - The findings hold in both robustness checks. Governor polls understate Becerra by −6.5 (likely voters only) and −5.9 (without sponsored polls; 10 of 10 understate). Propositions overstate Yes by +8.6 and +9.4.
+  - Exploratory: if every undecided voted No, the mean proposition error moves from +8.6 to −2.4, and 13 of 28 polls instead of 22 overstate Yes. Props 40–42 flip to understating Yes; Prop 39 still overstates Yes by +8.1. The correlation of undecided share with error is 0.06.
+- Sources opened: none new.

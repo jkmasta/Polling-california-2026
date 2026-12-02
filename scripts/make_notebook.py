@@ -199,6 +199,41 @@ ax.legend(frameon=False)
 fig.tight_layout(); fig.savefig(OUT / "figures" / "abs_error_vs_days.png", dpi=200); plt.close(fig)
 print(sorted(p.name for p in (OUT / "figures").glob("*.png")))""")
 
+md("""## 8a. Planned robustness checks
+
+These two checks were named in the proposal and the Nov. 12 progress report, before the final analysis: rerun the main summary (1) with likely-voter polls only and (2) without the two sponsored polls (Hilton campaign, Manhattan Institute).""")
+code("""checks = []
+for label, df in [("All polls (main result)", main),
+                  ("Likely-voter polls only", main[main["population"] == "Likely voters"]),
+                  ("Without sponsored polls", main[~main["sponsored"]])]:
+    t = summarize(df, "type").reset_index()
+    t.insert(0, "check", label)
+    checks.append(t)
+robustness = pd.concat(checks, ignore_index=True)
+robustness.to_csv(OUT / "robustness_checks.csv", index=False)
+robustness""")
+
+md("""## 8b. Exploratory: do undecided voters explain the lean toward Yes?
+
+*Added Dec. 2, 2026, after the results were known and in response to class feedback on Dec. 1 (why do proposition polls overstate Yes?). This is exploratory, not one of the tests fixed in advance.*
+
+The scoring method drops undecided respondents, which assumes they split like everyone else. Here each proposition poll is rescored assuming instead that **every** undecided respondent voted No: margin = Yes − (No + undecided), with undecided = 100 − Yes − No as published. This is the most No-leaning case, not an estimate of what undecideds actually did.""")
+code("""props = main[main["type"] == "Proposition"].copy()
+props["undecided"] = 100 - props["poll_yes"] - props["poll_no"]
+props["margin_all_undecided_no"] = props["poll_yes"] - (props["poll_no"] + props["undecided"])
+props["error_all_undecided_no"] = props["margin_all_undecided_no"] - props["actual_margin"]
+und = props.groupby("contest").agg(n=("pollster", "size"), mean_undecided=("undecided", "mean"),
+                                   mean_signed_error=("signed_error", "mean"),
+                                   mean_error_if_all_undecided_no=("error_all_undecided_no", "mean")).round(1)
+und.loc["All propositions"] = [len(props), props["undecided"].mean(), props["signed_error"].mean(),
+                               props["error_all_undecided_no"].mean()]
+und = und.round(1)
+und.to_csv(OUT / "exploratory_undecided.csv")
+print("Polls overstating Yes - standard:", int((props["signed_error"] > 0).sum()), "of", len(props),
+      "| if all undecideds voted No:", int((props["error_all_undecided_no"] > 0).sum()), "of", len(props))
+print("Correlation of undecided share with signed error:", round(props["undecided"].corr(props["signed_error"]), 2))
+und""")
+
 md("""## 9. California vs. national 2026 polling accuracy (Pew)
 
 *Added Nov. 13, 2026 at Prof. Alvarez's request. This is a descriptive comparison, not one of the tests fixed in advance.*
