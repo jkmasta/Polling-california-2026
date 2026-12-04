@@ -199,9 +199,9 @@ ax.legend(frameon=False)
 fig.tight_layout(); fig.savefig(OUT / "figures" / "abs_error_vs_days.png", dpi=200); plt.close(fig)
 print(sorted(p.name for p in (OUT / "figures").glob("*.png")))""")
 
-md("""## 8a. Planned robustness checks
+md("""## 8a. Robustness checks
 
-These two checks were named in the proposal and the Nov. 12 progress report, before the final analysis: rerun the main summary (1) with likely-voter polls only and (2) without the two sponsored polls (Hilton campaign, Manhattan Institute).""")
+Likely vs. registered voters was a question in the Oct. 15 proposal; dropping the sponsored polls was added in the Nov. 12 progress report, after the first results. Rerun the main summary (1) with likely-voter polls only and (2) without the two sponsored polls (Hilton campaign, Manhattan Institute).""")
 code("""checks = []
 for label, df in [("All polls (main result)", main),
                   ("Likely-voter polls only", main[main["population"] == "Likely voters"]),

@@ -115,3 +115,16 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
   - AAPOR report opened (aapor.org PDF): Senate 3.3, governor 5.0, House 7.0 (Sec. 2.1, p. 15); 2018 +0.1 and 2022 −0.6 (p. 5; Sec. 2.2). All match the lecture. The swing 2.3 vs. other 4.3 figures are for presidential polls (Table 2.1.1), so wording that calls them "races with fewer polls" is corrected to "states the campaigns didn't focus on."
   - Source dates: LAist/KQED Sept. 16; KQED Aug. 14; KQED Sept. 16. The Daily Republic page has no date.
 - Sources opened: aapor.org report PDF; laist.com; kqed.org (x2); dailyrepublic.com.
+
+## 2026-12-03 — Claude (main session): final deck; repo check
+- Asked: Jason approved building the final deck after the Dec. 3 snapshot.
+- Changed:
+  - requirements.txt pinned to versions tested from a fresh clone (every output table rebuilt identically). README has a tested "Reproduce" section and an outputs table.
+  - Chart subtitle shortened so it isn't cut off.
+  - Notebook section 8a text corrected: the likely- vs. registered-voter comparison was in the Oct. 15 proposal, but the "without sponsored polls" check was first named in the Nov. 12 progress report, after the first results, so it is not described as pre-registered.
+  - Built the 19-slide final deck (Slides artifact) from the outputs, results as of Dec. 3, 2026.
+- Checks:
+  - Every number on the slides was compared by script with outputs/*.csv, results.csv and national_benchmarks.csv. The only numbers not found there were the report year 2025 and the late-count margins, which were recomputed from results.csv and match.
+  - Slide fit checked by rendering.
+  - The repo is still private (gh api); Jason must make it public or give Prof. Alvarez access.
+- Sources opened: none new.
