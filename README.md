@@ -46,7 +46,26 @@ All sources are listed in [SOURCES.md](SOURCES.md).
 
 ## Reproduce
 
+Tested Dec. 3, 2026 from a fresh clone with Python 3.13 and the pinned versions in `requirements.txt`: every table in `outputs/` was rebuilt identically.
+
 ```
+python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 cd notebooks && jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
 ```
+
+The notebook reads only `data/clean/polls.csv`, `data/clean/results.csv` and `data/clean/national_benchmarks.csv`, and writes every table and chart in `outputs/`:
+
+| Output | What it holds |
+|---|---|
+| `poll_errors.csv` | One row per poll and contest: poll margin, actual margin, signed and absolute error |
+| `summary_by_type.csv`, `summary_by_contest.csv`, `summary_final_month.csv` | Main results (pre-registered) |
+| `summary_by_pollster.csv`, `summary_by_population.csv`, `summary_by_sponsorship.csv` | Breakdowns |
+| `robustness_checks.csv` | Planned checks: likely voters only; without sponsored polls |
+| `props_40_42_ranking.csv` | Did polls get the order of Props 40–42 right? |
+| `prop39_look.csv` | Follow-up on the Prop 39 miss (added after first results) |
+| `exploratory_undecided.csv` | Exploratory: all undecideds vote No (added after results, from class feedback) |
+| `national_comparison.csv` | California vs. Pew's national 2026 errors |
+| `figures/` | Signed error by contest; absolute error vs. days before the election |
+
+Results are as of the last Secretary of State snapshot in `results.csv` (Dec. 3, 2026, 11:52 a.m.); certification is Dec. 11, 2026.
