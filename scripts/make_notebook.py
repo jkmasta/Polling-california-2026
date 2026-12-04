@@ -234,6 +234,23 @@ print("Polls overstating Yes - standard:", int((props["signed_error"] > 0).sum()
 print("Correlation of undecided share with signed error:", round(props["undecided"].corr(props["signed_error"]), 2))
 und""")
 
+md("""## 8c. A closer look at the Prop 39 miss
+
+*Descriptive follow-up, named in the Nov. 12 progress report after the first results; not one of the tests fixed in advance.*
+
+Prop 39 (voter ID) had the largest average miss. This splits its polls, and Prop 40's for comparison, into the two pollsters that showed Prop 39 winning (SurveyUSA, Mason-Dixon) and the two that polled most often (Berkeley IGS, PPIC). The SurveyUSA and Mason-Dixon numbers come from news reports, and their question wording was not available, so differences in wording and method cannot be separated from a pollster (house) effect here.""")
+code("""p39 = main[main["contest"].isin(["Prop 39", "Prop 40"])].copy()
+def firm_group(o):
+    if "SurveyUSA" in o or "Mason-Dixon" in o: return "SurveyUSA / Mason-Dixon"
+    if o in ("Berkeley IGS", "PPIC"): return "Berkeley IGS / PPIC"
+    return "Other"
+p39["firm_group"] = p39["organization"].map(firm_group)
+prop39_look = p39.groupby(["contest", "firm_group"]).agg(n=("signed_error", "size"), mean_poll_yes=("poll_yes", "mean"),
+                                                        mean_signed_error=("signed_error", "mean")).round(1)
+prop39_look.to_csv(OUT / "prop39_look.csv")
+display(prop39_look)
+p39[p39["contest"] == "Prop 39"].sort_values("date")[["organization", "date", "poll_yes", "poll_no", "signed_error"]]""")
+
 md("""## 9. California vs. national 2026 polling accuracy (Pew)
 
 *Added Nov. 13, 2026 at Prof. Alvarez's request. This is a descriptive comparison, not one of the tests fixed in advance.*

@@ -104,3 +104,14 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 - Changed: data/clean/results.csv (+30 rows). Governor rows come from the SoS CSV ("December 3, 2026, 11:52 a.m."). The 14 proposition rows were transcribed from Jason's screenshot (captured Dec. 3, 5:08 p.m.). Its header was not captured, so the page time is assumed to be 11:52 a.m., the update in the governor CSV downloaded at the same time. Each Yes % was re-computed from the vote counts. Raw files saved in data/raw/results/. Reran notebooks/analysis.ipynb.
 - Effect: no finding changed; most numbers moved by 0.1 or less since Nov. 21. Governor mean signed error −7.9 (all 12 understate Becerra); propositions +8.5 (22 of 28 overstate Yes). Robustness checks and the exploratory undecided check unchanged in direction.
 - Sources opened: Jason's SoS CSV and screenshot only.
+
+## 2026-12-03 — Claude (main session): Prop 39 look; source checks
+- Asked: Jason approved the remaining work before the final deck.
+- Changed:
+  - scripts/make_notebook.py gains section 8c, a descriptive look at Prop 39, labeled as a follow-up after the first results. Notebook rerun; new outputs/prop39_look.csv.
+  - SOURCES.md: source 4 now has its URL and the section and page of each AAPOR figure, and sources 11–14 have their dates.
+- Finding (8c): the Prop 39 miss is concentrated in the three SurveyUSA and Mason-Dixon polls (mean poll Yes 48.7, signed error +30.1). Berkeley IGS and PPIC averaged +6.1 over five polls and were near zero by late October. The same two firms also leaned Yes on Prop 40 (+11.3 vs. +4.6), which points to a pollster (house) effect. Their question wording was not available, so wording and method cannot be separated from it.
+- Checks:
+  - AAPOR report opened (aapor.org PDF): Senate 3.3, governor 5.0, House 7.0 (Sec. 2.1, p. 15); 2018 +0.1 and 2022 −0.6 (p. 5; Sec. 2.2). All match the lecture. The swing 2.3 vs. other 4.3 figures are for presidential polls (Table 2.1.1), so wording that calls them "races with fewer polls" is corrected to "states the campaigns didn't focus on."
+  - Source dates: LAist/KQED Sept. 16; KQED Aug. 14; KQED Sept. 16. The Daily Republic page has no date.
+- Sources opened: aapor.org report PDF; laist.com; kqed.org (x2); dailyrepublic.com.

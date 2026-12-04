@@ -19,7 +19,7 @@ Every source used in the proposal deck and research plan, with where it is used.
 
 | # | Source | Used for |
 |---|---|---|
-| 4 | AAPOR Task Force on 2024 Pre-Election Polling. *An Evaluation of the 2024 General Election Polls.* American Association for Public Opinion Research, 2025. (Assigned course reading.) | Error method (two-party margin, signed and absolute error); 2016/2020/2024 direction of error; 2018 +0.1 and 2022 −0.6; 2024 Senate 3.3 / governor 5.0 / House 7.0; swing 2.3 vs. non-swing 4.3. Figures taken from the Oct. 6 lecture slides, which cite Table 2.1.1, Table 2.2.1 and Sections 2.1–2.9. |
+| 4 | AAPOR Task Force on 2024 Pre-Election Polling. *An Evaluation of the 2024 General Election Polls.* American Association for Public Opinion Research, Oct. 2025. https://aapor.org/wp-content/uploads/2025/10/AAPOR-Task-Force-on-2024-Pre-Election-Polling_Report.pdf (Assigned course reading.) | Error method (two-party margin, signed and absolute error); 2016/2020/2024 direction of error; 2018 +0.1 and 2022 −0.6; 2024 Senate 3.3 / governor 5.0 / House 7.0; swing 2.3 vs. non-swing 4.3. Figures taken from the Oct. 6 lecture slides, which cite Table 2.1.1, Table 2.2.1 and Sections 2.1–2.9. | Checked against the report Dec. 3, 2026: Senate 3.3, House 7.0 and governor 5.0 (Sec. 2.1, p. 15; Table 2.1.1); swing-state 2.3 vs. other-state 4.3 are *presidential* polls (Table 2.1.1, pp. 13–14); 2018 +0.1 and 2022 −0.6 (p. 5; Sec. 2.2, p. 17); error definitions (Sec. 1, p. 12).
 
 ## 3. Polls (primary data)
 
@@ -36,10 +36,10 @@ Every source used in the proposal deck and research plan, with where it is used.
 
 | # | Source | URL | Used for |
 |---|---|---|---|
-| 11 | LAist. "California billionaires tax has slim lead in new poll." Sept. 2026 (exact date not confirmed). | https://laist.com/news/politics/california-billionaires-tax-lim-lead-poll | Prop 40 is a one-time 5% tax; Props 41/42 nullify it if they get more votes; Prop 39 43% Yes / 55% No |
-| 12 | KQED. "California Billionaire Tax Has Strong Support of Democratic Voters, New Poll Shows." | https://www.kqed.org/news/12095116 | Cross-check of IGS Prop 39 and Prop 40 results |
-| 13 | KQED. "California Billionaires Tax Has a Slim Lead in New Poll, but Still 'a Lot of Work to Do.'" | https://www.kqed.org/news/12099825/california-billionaires-tax-has-a-slim-lead-in-new-poll-but-still-a-lot-of-work-to-do | Cross-check of Props 40–42 rules |
-| 14 | Daily Republic. "Poll: Californians split on proposed tax on billionaires, sour on voter ID requirement." | https://www.dailyrepublic.com/news/poll-californians-split-on-proposed-tax-on-billionaires-sour-on-voter-id-requirement/article_9019612d-fade-42e7-ad42-eae177ab1222.html | IGS poll co-sponsored by the Los Angeles Times; IGS Props 41 and 42 results |
+| 11 | LAist. "California billionaires tax has slim lead in new poll." Marisa Lagos (KQED, republished by LAist), Sept. 16, 2026. | https://laist.com/news/politics/california-billionaires-tax-lim-lead-poll | Prop 40 is a one-time 5% tax; Props 41/42 nullify it if they get more votes; Prop 39 43% Yes / 55% No |
+| 12 | KQED. "California Billionaire Tax Has Strong Support of Democratic Voters, New Poll Shows." Marisa Lagos, Aug. 14, 2026. | https://www.kqed.org/news/12095116 | Cross-check of IGS Prop 39 and Prop 40 results |
+| 13 | KQED. "California Billionaires Tax Has a Slim Lead in New Poll, but Still 'a Lot of Work to Do.'" Marisa Lagos, Sept. 16, 2026. | https://www.kqed.org/news/12099825/california-billionaires-tax-has-a-slim-lead-in-new-poll-but-still-a-lot-of-work-to-do | Cross-check of Props 40–42 rules |
+| 14 | Daily Republic. "Poll: Californians split on proposed tax on billionaires, sour on voter ID requirement." Apparently a Los Angeles Times story syndicated by Tribune News Service; no byline or date on the page (mid-Aug. 2026, from "released Friday" and the Aug. 3–9 field dates). | https://www.dailyrepublic.com/news/poll-californians-split-on-proposed-tax-on-billionaires-sour-on-voter-id-requirement/article_9019612d-fade-42e7-ad42-eae177ab1222.html | IGS poll co-sponsored by the Los Angeles Times; IGS Props 41 and 42 results |
 | 15 | FOX 11 Los Angeles. "Election 2026 Voter Guide: What's on the California General Election ballot." | https://www.foxla.com/election/election-2026-california-voter-guide | Results website address; 30-day canvass |
 
 ## 5. Election administration (results data)
@@ -139,10 +139,10 @@ Open these in a browser; if the numbers check out before the Nov. 2 freeze, add 
 ## Notes on source quality
 
 - **Primary sources** (the pollsters' own releases, the Secretary of State, the syllabus and lectures) carry every number in the analysis. News articles are used only to cross-check them.
-- **AAPOR figures** come from the Oct. 6 lecture slides. Before the final report, check each figure against the AAPOR report itself and cite the table directly.
+- **AAPOR figures** were first taken from the Oct. 6 lecture slides. On Dec. 3, 2026 each was checked against the AAPOR report itself (source 4, with section and page numbers). All match. One wording fix: the 2.3 vs. 4.3 comparison is for *presidential* polls in swing states vs. other states, which the report describes as states "not the primary focus of the campaigns."
 - **Sponsored polls:** the Hilton campaign poll (internal) and the Manhattan Institute poll (conservative think tank) are real data but have a sponsor with a stake in the result. Record the sponsor in `polls.csv` and test whether these polls differ from the nonpartisan ones.
 - **News reports that misstate a poll:** a Mercury News report (reprinted by CPA Practice Advisor) gives PPIC's Prop 40 result as 52–42; PPIC's own release says 52–46. Always use the pollster's release when the two disagree.
 - **KQED vs. Berkeley IGS (October):** KQED described Props 41 and 42 as "slightly ahead"; the IGS release tables and text show both behind (41: 38–47; 42: 43–45). The release is used.
 - **ActiVote:** its release pages do not describe how respondents are recruited, and its field periods are long (2–3 weeks). Treat its results with care until its methodology page is checked.
 - **Pew's polling averages (source 51)** are built from aggregator averages (RealClearPolitics, Silver Bulletin, FiftyPlusOne). That is Pew's published method, cited as Pew's finding. The no-aggregator rule covers this project's own poll data, which still comes only from verified releases. Pew's numbers may change as counts finish; recheck before the final report.
-- **Unverified dates:** source 11's publication date and sources 12–14's publication dates are not yet confirmed. Check them when saving the PDFs.
+- **Dates checked Dec. 3, 2026:** sources 11 and 13 Sept. 16, 2026; source 12 Aug. 14, 2026. Source 14 shows no date or byline; it is used only as a cross-check.
