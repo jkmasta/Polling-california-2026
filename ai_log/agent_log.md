@@ -98,3 +98,9 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
   - The findings hold in both robustness checks. Governor polls understate Becerra by −6.5 (likely voters only) and −5.9 (without sponsored polls; 10 of 10 understate). Propositions overstate Yes by +8.6 and +9.4.
   - Exploratory: if every undecided voted No, the mean proposition error moves from +8.6 to −2.4, and 13 of 28 polls instead of 22 overstate Yes. Props 40–42 flip to understating Yes; Prop 39 still overstates Yes by +8.1. The correlation of undecided share with error is 0.06.
 - Sources opened: none new.
+
+## 2026-12-03 — Claude (main session): Dec. 3 results snapshot
+- Asked: add the Secretary of State results Jason supplied.
+- Changed: data/clean/results.csv (+30 rows). Governor rows come from the SoS CSV ("December 3, 2026, 11:52 a.m."). The 14 proposition rows were transcribed from Jason's screenshot (captured Dec. 3, 5:08 p.m.). Its header was not captured, so the page time is assumed to be 11:52 a.m., the update in the governor CSV downloaded at the same time. Each Yes % was re-computed from the vote counts. Raw files saved in data/raw/results/. Reran notebooks/analysis.ipynb.
+- Effect: no finding changed; most numbers moved by 0.1 or less since Nov. 21. Governor mean signed error −7.9 (all 12 understate Becerra); propositions +8.5 (22 of 28 overstate Yes). Robustness checks and the exploratory undecided check unchanged in direction.
+- Sources opened: Jason's SoS CSV and screenshot only.
