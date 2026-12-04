@@ -183,7 +183,7 @@ ax.axvline(0, color=GRID, lw=1, zorder=1)
 ax.set_yticks(range(len(order)), order)
 ax.invert_yaxis()
 ax.set_xlabel("Signed error, points (poll margin − actual margin)\\n← understated Yes / Becerra     overstated Yes / Becerra →")
-ax.set_title(f"Poll errors by contest (dots = polls, red = mean)\\nOfficial results, latest count per contest (oldest used: {SNAPSHOT_PRETTY}); not yet certified", loc="left", fontsize=12)
+ax.set_title(f"Poll errors by contest (dots = polls, red = mean)\\nResults as of {SNAPSHOT_PRETTY} (latest count; not yet certified)", loc="left", fontsize=12)
 fig.tight_layout(); fig.savefig(OUT / "figures" / "signed_error_by_contest.png", dpi=200); plt.close(fig)
 
 # Figure 2: absolute error vs days before election
