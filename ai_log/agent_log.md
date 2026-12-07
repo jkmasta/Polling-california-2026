@@ -129,3 +129,8 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 - Changed: docs/feedback_2026-12-01.md now shows initials only. The file's history was rewritten (git filter-branch on the commits from Dec. 2 onward) so the first names are not in any commit on main, then force-pushed. Commits before Dec. 2, including the Nov. 2 freeze commit e28817e, are unchanged.
 - Not done: changing the visibility to public. The session's GitHub proxy refuses settings changes (HTTP 403), so Jason must do it in GitHub's settings.
 - Note for Jason: the two Oct. 14 commits made on github.com show his personal Gmail as author. Rewriting them would change the freeze commit's ID, so they were left as they are.
+
+## 2026-12-06 — Correction: Jason's redesign of the final deck
+- Jason redesigned and edited the final deck in PowerPoint (Dec. 6; about 1.5 hours of editing by the file's own record). He applied a new design theme to the title and question slides, restyled the tables, highlighted key words in the findings, re-laid out slides and trimmed notes and footers.
+- The slide text, numbers, charts and speaker notes come from Claude's Dec. 3 draft; Claude then fixed one typo and the AI-use line in Jason's version.
+- Correction: Claude's first reply on Dec. 6 compared only the text and wrongly described Jason's changes as small trims. It missed the design work.
