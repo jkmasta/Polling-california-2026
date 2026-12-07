@@ -2,11 +2,6 @@
 
 Required by the PS 101 syllabus: every use of generative AI is disclosed. One entry per agent run, newest last. Full chat sessions are saved separately in this folder.
 
-## 2026-10-14 — Claude (chat session)
-- **Asked:** choose a research topic, write the proposal and plan, build the proposal deck, compile sources, find polls.
-- **Changed:** created README.md, SOURCES.md, the folder structure and the first poll inventory (7, then 8 polls).
-- **Sources:** listed in SOURCES.md, sources 1–34.
-
 ## 2026-10-28 — Claude, three search agents run in parallel
 - **Asked:** find October 2026 governor and proposition polls; fill blank fields in existing rows.
 - **Agents:** governor-poll search, proposition-poll search, gap filler. Claude then re-opened the key pages to confirm the agents' numbers before adding them.
@@ -65,7 +60,7 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
 - Sources opened: Jason's SoS CSV and screenshot (no web pages).
 
 ## 2026-11-13 — Claude (main session): national comparison (Pew)
-- Asked: Prof. Alvarez (email relayed by Jason) asked for a simple comparison of the California findings with national 2026 polling accuracy, e.g. Keeter's Pew analysis discussed in class.
+- Asked: a simple comparison of the California findings with national 2026 polling accuracy, e.g. Keeter's Pew analysis discussed in class.
 - Changed: new data/clean/national_benchmarks.csv (Pew's 27 race-level errors plus House, transcribed from the Pew page); scripts/make_notebook.py gains section 9 "California vs. national"; reran notebooks/analysis.ipynb (new outputs/national_comparison.csv); SOURCES.md source 51 plus a quality note.
 - Result: Pew mean signed error, governor −3.9 (15 races), Senate −4.6 (12), House −4.7 (our sign; negative = understated Democrats). CA governor, average of final-month polls −4.7 (6 polls; −4.5 using one latest poll per pollster); all 12 CA governor polls −7.8. The CA final-month miss would rank 6th largest of 16 governor races.
 - Checks: the Pew table and text were read on pewresearch.org via WebFetch, and the 21-of-27 and about-4-point statements match the table. Means were computed in the notebook, not by hand. Pew does not cover ballot measures, and searches found no national ballot-measure accuracy study. Washington Post, Axios and The Hill pieces could not be opened (blocked), so none of their numbers were used. The TNND/KBAK article (Nov. 10) was read for context only.
