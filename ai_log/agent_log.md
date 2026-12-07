@@ -128,3 +128,9 @@ Required by the PS 101 syllabus: every use of generative AI is disclosed. One en
   - Slide fit checked by rendering.
   - The repo is still private (gh api); Jason must make it public or give Prof. Alvarez access.
 - Sources opened: none new.
+
+## 2026-12-06 — Claude (main session): prepare repo for public release
+- Asked: Jason chose to make the repo public, with classmates' first names in the feedback file changed to initials first.
+- Changed: docs/feedback_2026-12-01.md now shows initials only. The file's history was rewritten (git filter-branch on the commits from Dec. 2 onward) so the first names are not in any commit on main, then force-pushed. Commits before Dec. 2, including the Nov. 2 freeze commit e28817e, are unchanged.
+- Not done: changing the visibility to public. The session's GitHub proxy refuses settings changes (HTTP 403), so Jason must do it in GitHub's settings.
+- Note for Jason: the two Oct. 14 commits made on github.com show his personal Gmail as author. Rewriting them would change the freeze commit's ID, so they were left as they are.
